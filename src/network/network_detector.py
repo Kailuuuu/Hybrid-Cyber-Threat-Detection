@@ -1,5 +1,5 @@
 
-from ml_network_detector import predict_network_threat
+from src.network.ml_network_detector import predict_network_threat
 
 def detect_network_threat(
     connection_count,
