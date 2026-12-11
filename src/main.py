@@ -1,7 +1,7 @@
 
-from network.network_detector import detect_network_threat
-from malware.malware_detector import detect_malware_indicators
-from detection.hybrid_detector import analyze_hybrid_threat
+from src.network.network_detector import detect_network_threat
+from src.malware.malware_detector import detect_malware_indicators
+from src.detection.hybrid_detector import analyze_hybrid_threat
 
 
 def get_integer_input(message):
