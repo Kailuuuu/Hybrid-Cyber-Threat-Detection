@@ -1,5 +1,5 @@
 
-from ml_network_detector import predict_network_threat
+from src.network.ml_network_detector import predict_network_threat
 
 def detect_network_threat(
     connection_count,
@@ -49,8 +49,8 @@ def detect_network_threat(
         flagged_ip=flagged_ip
     )
 
-    # 6. Combine rule-based and ML results
-    if ml_result["prediction"] == 1:
+     # 6. Combine rule-based and ML results
+    if risk_score >= 50 or ml_result["prediction"] == 1:
         status = "SUSPICIOUS"
     else:
         status = "NORMAL"
